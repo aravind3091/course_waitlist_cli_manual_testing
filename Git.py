@@ -1,0 +1,1 @@
+cd "C:\Users\Aravind Raja K\Downloads\course_waitlist_cli_manual_testing"
